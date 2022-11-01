@@ -1,0 +1,13 @@
+# 2.0 (BETA) 
+- [MAJOR] **Completely removed all HTML and replace with LUA code**.
+- [MAJOR] **No longer need to manually enter storage total size**.
+- [ADDED] Option to view in L or KL on screen.
+- [ADDED] Option to show or hide top bar.
+- [ADDED] Option to show or hide screen widget.
+- [ADDED] Total size of storage available in LUA chat when activating script.
+- [ADDED] Total number of screens connected in LUA chat when activating script.
+- [ADDED] Warning if container or hub is not connected in LUA chat when activating script.
+- [ADDED] Container or hub slot number in LUA chat when activating script.
+- [CHANGED] Wording in total used storage in LUA chat when activating script.
+- [CHANGED] Wording in total percent used in LUA chat when activating script.
+- [CHANGED] Background color option to accept RGB color values.
