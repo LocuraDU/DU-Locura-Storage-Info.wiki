@@ -10,4 +10,4 @@
 - [ADDED] Container or hub slot number in LUA chat when activating script.
 - [CHANGED] Wording in total used storage in LUA chat when activating script.
 - [CHANGED] Wording in total percent used in LUA chat when activating script.
-- [CHANGED] Background color option to accept RGB color values.
+- [CHANGED] Background color option now needs RGB color values.
