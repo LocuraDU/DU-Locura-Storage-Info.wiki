@@ -15,3 +15,4 @@
 # 1.1 (8/14/2022)
 - [REPLACED] Out of date LUA functions with new current ones.
 - [ADDED] "Storage" as an option for basic storage use.
+- [CHANGED] Background color.
