@@ -1,4 +1,4 @@
-# 2.0 (BETA) 
+# 2.0 (11/1/2022) 
 - [MAJOR] **Completely removed all HTML and replace with LUA code**.
 - [MAJOR] **No longer need to manually enter storage total size**.
 - [ADDED] Option to view in L or KL on screen.
