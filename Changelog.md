@@ -12,3 +12,6 @@
 - [CHANGED] Wording in total percent used in LUA chat when activating script.
 - [CHANGED] Background color option now needs RGB color values.
 - [REMOVED] Trithorium from the options list.
+# 1.1 (8/14/2022)
+- [REPLACED] Out of date LUA functions with new current ones.
+- [ADDED] "Storage" as an option for basic storage use.
