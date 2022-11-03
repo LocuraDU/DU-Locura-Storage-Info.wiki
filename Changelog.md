@@ -1,5 +1,6 @@
 # v2.1 (BETA)
-- [CHANGED] Code layout, all backend does nothing on front end, It's for me.
+- [MAJOR] Code layout changes, all backend does nothing on front end. It's for me.
+- [CHANGED] Moved the item icon image down just a bit for a better horizontal center.
 # v2.0 (11/1/2022) 
 - [MAJOR] **Completely removed all HTML and replace with LUA code**.
 - [MAJOR] **No longer need to manually enter storage total size**.
