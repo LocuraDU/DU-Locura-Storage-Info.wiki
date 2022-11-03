@@ -1,3 +1,5 @@
+# 2.1 (BETA)
+- [CHANGED] Code layout, all backend does nothing on front end, It's for me.
 # 2.0 (11/1/2022) 
 - [MAJOR] **Completely removed all HTML and replace with LUA code**.
 - [MAJOR] **No longer need to manually enter storage total size**.
