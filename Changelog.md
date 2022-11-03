@@ -1,6 +1,8 @@
 # v2.1 (BETA)
 - [MAJOR] Code layout changes, all backend does nothing on front end. It's for me.
 - [CHANGED] Moved the item icon image down just a bit for a better horizontal center.
+- [REMOVED] Trithorium from the options list... for real this time.
+- [REMOVED] Thoramine from the options list.
 # v2.0 (11/1/2022) 
 - [MAJOR] **Completely removed all HTML and replace with LUA code**.
 - [MAJOR] **No longer need to manually enter storage total size**.
