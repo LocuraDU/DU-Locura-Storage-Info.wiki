@@ -1,6 +1,6 @@
-# 2.1 (BETA)
+# v2.1 (BETA)
 - [CHANGED] Code layout, all backend does nothing on front end, It's for me.
-# 2.0 (11/1/2022) 
+# v2.0 (11/1/2022) 
 - [MAJOR] **Completely removed all HTML and replace with LUA code**.
 - [MAJOR] **No longer need to manually enter storage total size**.
 - [ADDED] Option to view in L or KL on screen.
@@ -14,7 +14,7 @@
 - [CHANGED] Wording in total percent used in LUA chat when activating script.
 - [CHANGED] Background color option now needs RGB color values.
 - [REMOVED] Trithorium from the options list.
-# 1.1 (8/14/2022)
+# v1.1 (8/14/2022)
 - [REPLACED] Out of date LUA functions with new current ones.
 - [ADDED] "Storage" as an option for basic storage use.
 - [CHANGED] Background color.
