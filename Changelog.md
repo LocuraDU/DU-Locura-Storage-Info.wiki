@@ -1,5 +1,6 @@
 # v2.1 (BETA)
 - [MAJOR] Code layout changes, all backend does nothing on front end. It's for me.
+- [ADDED] Option to show total market value of contents.
 - [CHANGED] Moved the item icon image down just a bit for a better horizontal center.
 - [REMOVED] Trithorium from the options list... for real this time.
 - [REMOVED] Thoramine from the options list.
