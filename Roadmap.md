@@ -1,1 +1,1 @@
-?
+- Remove having to add the ore names and replace with adding item id numbers so any object in game can be used.
