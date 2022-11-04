@@ -4,6 +4,7 @@
 - [CHANGED] Moved the item icon image down just a bit for a better horizontal center.
 - [REMOVED] Trithorium from the options list... for real this time.
 - [REMOVED] Thoramine from the options list.
+- [FIXED] Percentage not showing for anything under 1000L.
 # v2.0 (11/1/2022) 
 - [MAJOR] **Completely removed all HTML and replace with LUA code**.
 - [MAJOR] **No longer need to manually enter storage total size**.
