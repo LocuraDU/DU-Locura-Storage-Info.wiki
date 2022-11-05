@@ -1,7 +1,12 @@
 # v2.1 (BETA)
 - [MAJOR] Code layout changes, all backend does nothing on front end. It's for me.
 - [ADDED] Option to show total market value of contents.
+- [ADDED] A small Locura GitHub URL to the screen, with the option to remove it.
+- [ADDED] The item ID name to the left side of the header (JericoBar).
+- [ADDED] Option to change the large text under the percentage bar.
 - [CHANGED] Moved the item icon image down just a bit for a better horizontal center.
+- [CHANGED] You now get items by using the item ID allowing any item in game to be used.
+- [CHANGED] Script name is now on the right side with the version number.
 - [REMOVED] Trithorium from the options list... for real this time.
 - [REMOVED] Thoramine from the options list.
 - [FIXED] Percentage not showing for anything under 1000L.
