@@ -4,6 +4,7 @@
 - [ADDED] A small Locura GitHub URL to the screen, with the option to remove it.
 - [ADDED] The item ID name to the left side of the header (JericoBar).
 - [ADDED] Option to change the large text under the percentage bar.
+- [ADDED] Loaded item ID in LUA chat when activating script.
 - [CHANGED] Moved the item icon image down just a bit for a better horizontal center.
 - [CHANGED] You now get items by using the item ID allowing any item in game to be used.
 - [CHANGED] Script name is now on the right side with the version number.
