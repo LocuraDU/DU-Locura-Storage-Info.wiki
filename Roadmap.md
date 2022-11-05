@@ -1,2 +1,2 @@
-- Remove having to add the ore names and replace with adding item ID numbers so any object in game can be used.
-- Using ID would also allow users to make this a very easy sales sign for stores.
+- <del>Remove having to add the ore names and replace with adding item ID numbers so any object in game can be used.</del>
+- Show item count
