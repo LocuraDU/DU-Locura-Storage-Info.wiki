@@ -1,4 +1,4 @@
-# v2.1 (BETA)
+# v2.1 (11/07/2022)
 - [MAJOR] Code layout changes, all backend does nothing on front end. It's for me.
 - [ADDED] Option to show total market value of contents.
 - [ADDED] A small Locura GitHub URL to the screen, with the option to remove it.
