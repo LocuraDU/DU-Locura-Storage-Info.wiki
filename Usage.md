@@ -10,7 +10,7 @@
  Hides the item tier that shows on the left of the header bar.
 - :green_square: Checked = True (Will hide)
 - :red_square: Unchecked = False (Will show)
-# Reverse RGB (v2.1+)
+# Reverse RGB (v2.2+)
  Reverses the RGB on the percent bar.
 - :green_square: Checked = True (Green/Yellow/Orange/Red)
 - :red_square: Unchecked = False (Red/Orange/Yellow/Green)
