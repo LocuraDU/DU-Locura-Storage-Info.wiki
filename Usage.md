@@ -1,11 +1,11 @@
 # Material
  This has been changed in (v2.1+) to edit the text under the percentage bar. 
+# Item ID (v2.1+)
+ Change the itemID based on the item you are keeping track of. A list of game ID's are found here (https://du-lua.dev/#/items). The itemID tells the script what icon, and name, to show on the screen. 
 # Show Count (v2.2+)
  This will show how many items are left in the container. HOWEVER the container must only have one type of item (ID) in the container. Mixed containers will not work.
 - :green_square: Checked = True (Will show)
 - :red_square: Unchecked = False (Will hide)
-# Item ID (v2.1+)
- Change the itemID based on the item you are keeping track of. A list of game ID's are found here (https://du-lua.dev/#/items). The itemID tells the script what icon, and name, to show on the screen. 
 # Hide GitHub (v2.1+)
  Hides the GitHub link on the right side of the screen line divider.
 - :green_square: Checked = True (Will hide)
