@@ -4,8 +4,12 @@
  Change the itemID based on the item you are keeping track of. A list of game ID's are found here (https://du-lua.dev/#/items). The itemID tells the script what icon, and name, to show on the screen. 
 # hideGithub (v2.1+)
  Hides the GitHub link on the right side of the screen line divider.
+- :green_square: Checked = True (Will hide)
+- :red_square: Unchecked = False (Will show)`
 # hideTier (v2.1+)
  Hides the item tier that shows on the left of the header bar.
+- :green_square: Checked = True (Will hide)
+- :red_square: Unchecked = False (Will show)`
 # Background Color (v1.1+)
 This will change the background color. Must be in RGB format. Please note how the current color is formatted to get yours to work. Colors need to be followed by /255 and need to have the commas in the correct places. Example... `"15/255,24/255,29/255"`
 # Wallpaper URL (v2.0+)
