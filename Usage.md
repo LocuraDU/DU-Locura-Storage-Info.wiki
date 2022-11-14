@@ -18,6 +18,8 @@ This is for the background image URL. This URL will need to be a NQ URL.
 - This lets you set the ore or object value that you want used to calculate the total value.
 # Show Value (v2.1+)
 - This lets you choose to show, or not show the total value on the screen. 
+- :green_square: Checked = True (Will hide)
+- :red_square: Unchecked = False (Will show)`
 # Use Wallpaper (v2.0+)
  If you want to use the background or not. 
 - :green_square: Checked = True (will use background image)
