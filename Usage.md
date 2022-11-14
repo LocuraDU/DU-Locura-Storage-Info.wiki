@@ -1,12 +1,12 @@
 # Material
  This has been changed in (v2.1+) to edit the text under the percentage bar. 
-# itemID (v2.1+)
+# Item ID (v2.1+)
  Change the itemID based on the item you are keeping track of. A list of game ID's are found here (https://du-lua.dev/#/items). The itemID tells the script what icon, and name, to show on the screen. 
-# hideGithub (v2.1+)
+# Hide GitHub (v2.1+)
  Hides the GitHub link on the right side of the screen line divider.
 - :green_square: Checked = True (Will hide)
 - :red_square: Unchecked = False (Will show)`
-# hideTier (v2.1+)
+# Hide Tier (v2.1+)
  Hides the item tier that shows on the left of the header bar.
 - :green_square: Checked = True (Will hide)
 - :red_square: Unchecked = False (Will show)`
