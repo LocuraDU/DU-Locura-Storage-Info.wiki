@@ -28,7 +28,7 @@ This is for the background image URL. This URL will need to be a NQ URL.
 Will show or hide the screen widget on the bottom right side. 
 - :green_square: Checked = True (Will hide)
 - :red_square: Unchecked = False (Will show)`
-# Show/Hide JericoBar (v2.0+)
+# Hide JericoBar (v2.0+)
 This will hide the top header bar or the 'JericoBar" as I call it. I use a lot of his scripts also, so I like for my screens to match. 
 - :green_square: Checked = True (Will show)
 - :red_square: Unchecked = False (Will hide)
