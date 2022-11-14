@@ -10,6 +10,10 @@
  Hides the item tier that shows on the left of the header bar.
 - :green_square: Checked = True (Will hide)
 - :red_square: Unchecked = False (Will show)
+# Reverse RGB (v2.1+)
+ Reverses the RGB on the percent bar.
+- :green_square: Checked = True (Green/Yellow/Orange/Red)
+- :red_square: Unchecked = False (Red/Orange/Yellow/Green)
 # Background Color (v1.1+)
 This will change the background color. Must be in RGB format. Please note how the current color is formatted to get yours to work. Colors need to be followed by /255 and need to have the commas in the correct places. Example... `"15/255,24/255,29/255"`
 # Wallpaper URL (v2.0+)
