@@ -1,50 +1,11 @@
 # Material
-This is the setting you need to use, which all options are below. This list is CASE sensitive, and must be entered as is shown. This setting controls the heading of the screen as well as the icon image.
-- :green_square: Storage (Shows Container Icon For General Use)
-- :green_square: Bauxite
-- :green_square: Aluminium
-- :green_square: Coal
-- :green_square: Carbon
-- :green_square: Hematite
-- :green_square: Iron
-- :green_square: Quartz
-- :green_square: Silicon
-- :green_square: Chromite
-- :green_square: Chromium
-- :green_square: Limestone
-- :green_square: Calcium
-- :green_square: Malachite
-- :green_square: Copper
-- :green_square: Natron
-- :green_square: Sodium
-- :green_square: Acanthite
-- :green_square: Silver
-- :green_square: Garnierite
-- :green_square: Nickel
-- :green_square: Petalite
-- :green_square: Lithium
-- :green_square: Pyrite
-- :green_square: Sulfur
-- :green_square: Cobaltite
-- :green_square: Cobalt
-- :green_square: Cryolite
-- :green_square: Fluorine
-- :green_square: GoldNuggets
-- :green_square: Gold
-- :green_square: Kolbeckite
-- :green_square: Scandium
-- :green_square: Columbite
-- :green_square: Niobium
-- :green_square: Ilmenite
-- :green_square: Titanium
-- :green_square: Rhodonite
-- :green_square: Manganese
-- :green_square: Thoramine
-- :green_square: Trithorium
-- :green_square: Vanadinite
-- :green_square: Vanadium
-- :green_square: Hydrogen
-- :green_square: Oxygen
+ This has been changed in (v2.1+) to edit the text under the percentage bar. 
+# itemID (v2.1+)
+ Change the itemID based on the item you are keeping track of. A list of game ID's are found here (https://du-lua.dev/#/items). The itemID tells the script what icon, and name, to show on the screen. 
+# hideGithub (v2.1+)
+ Hides the GitHUb link on the right side of the screen line divider.
+# hideTier (v2.1+)
+ Hides the item tier that shows on the left of the header bar.
 # Background Color (v1.1+)
 This will change the background color. Must be in RGB format. Please note how the current color is formatted to get yours to work. Colors need to be followed by /255 and need to have the commas in the correct places. Example... `"15/255,24/255,29/255"`
 # Wallpaper URL (v2.0+)
