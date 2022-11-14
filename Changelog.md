@@ -1,5 +1,6 @@
 # v2.2 (BETA)
 - [ADDED] Option to reverse the RGB colors for the percent bar.
+- [CHANGED] Header bar item name is now all caps.
 # v2.1 (11/07/2022)
 - [MAJOR] Code layout changes, all backend does nothing on front end. It's for me.
 - [ADDED] Option to show total market value of contents.
