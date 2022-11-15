@@ -1,2 +1,2 @@
-- <del>Remove having to add the ore names and replace with adding item ID numbers so any object in game can be used.</del>
-- Show item count
+- <del>Remove having to add the ore names and replace with adding item ID numbers so any object in game can be used.</del> (Added v2.1)
+- <del>Show item count</del> (Added v2.2)
