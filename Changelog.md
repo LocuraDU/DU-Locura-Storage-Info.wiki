@@ -1,4 +1,8 @@
-# v2.2 (BETA) & v2.3 (ALPHA) (MERGE)
+# v2.2 (BETA) & v2.3 (ALPHA)
+
+:heavy_exclamation_mark: | v2.2 (BETA) & v2.3 (ALPHA) will be merged and released as v2.2 when ready. Current nightly build is [beta23.json](https://github.com/LocuraDU/DU-Locura-Storage-Info/blob/main/beta/beta23.json).
+:---: | :---
+
 - [ADDED] Option to reverse the RGB colors for the percent bar.
 - [ADDED] Option to show how many items left in container. 
 - [ADDED] **Up to 5 screens, and 5 container/hub support.**
