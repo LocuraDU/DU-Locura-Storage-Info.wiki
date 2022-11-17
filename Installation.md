@@ -2,6 +2,14 @@
 - Link Programming Board to Screen/Sign, Hub or Container (link order not important).
 - Copy contents of "config.json" and right click on programming board > Advanced > Paste Lua configuration from clipboard.
 - Edit Lua Parameters ([See Usage Wiki Page](https://github.com/LocuraDU/DU-Locura-Storage-Info/wiki/Usage))
-- Turn on Screen & Activate Board.
+- Turn on Screen & Activate Board. (v2.2+ will auto turn on any screens that are off.)
+
+## v2.2+
+ If you are updating to version 2.2+ from a past version, everything will work as intended. **HOWEVER** now you will be able to link up to 5 hubs/containers and screens in "pairs" or "zones".
+
+The script is now divided into "pairs" or "zones". Slots 1-2, 3-4, 5-6, 7-8, and 9/10. You cannot have a screen linked to slot 7 and slot 8. Those are in the same zone. Link order however does not matter however in those zones.
+
 # Optional
-- Link relay to programming boards then link pressure tile or detector to relay (forces update when standing on pressure tile)
+Link relay to programming board, then link pressure tile or detector zone to relay. This will force a board update when standing on pressure tile or in detection zone.
+:heavy_exclamation_mark: | If you are using all 5 screens and containers/hubs this will no longer work. This is due to a slot restriction by NQ.
+:---: | :---
