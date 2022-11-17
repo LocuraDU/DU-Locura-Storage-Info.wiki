@@ -5,7 +5,7 @@
 - Turn on Screen & Activate Board. (v2.2+ will auto turn on any screens that are off.)
 
 ## v2.2+
- If you are updating to version 2.2+ from a past version, everything will work as intended. **HOWEVER** now you will be able to link up to 5 hubs/containers and screens in "pairs" or "zones".
+ If you are updating to version 2.2+ from a past version, everything will work as intended. **HOWEVER** now you will be able to link up to 5 hubs/containers and 5 screens in "pairs" or "zones". This will allow you to show contents of 5 containers/hubs on 5 different screens with only one board.
 
 The script is now divided into "pairs" or "zones". Slots 1-2, 3-4, 5-6, 7-8, and 9/10. You cannot have a screen linked to slot 7 and slot 8. Those are in the same zone. Link order however does not matter however in those zones.
 
