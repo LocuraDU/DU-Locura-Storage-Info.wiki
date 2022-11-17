@@ -1,6 +1,13 @@
 # Options Added In v2.2
 ## Show Count
- This will show how many items are left in the container. HOWEVER the container must only have one type of item (ID) in the container. Mixed containers will not work.
+ This will show how many items are left in the container.
+
+:heavy_exclamation_mark: | Cant be used with the "Show Value" setting.
+:---: | :---
+
+:heavy_exclamation_mark: | Cant be used with mixed containers. Containers must have only one ID inside them.
+:---: | :---
+
 - :green_square: Checked = True (Will show)
 - :red_square: Unchecked = False (Will hide)
 ## Reverse RGB
