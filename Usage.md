@@ -2,24 +2,14 @@
 ## Show Count
  This will show how many items are left in the container.
 
-> **Note**
-> Doesn't get restricted by NQ's 30-second refresh rule, and can be refreshed as many times as needed.
-
-
-
-
-
 :white_check_mark: | Doesn't get restricted by NQ's 30-second refresh rule, and can be refreshed as many times as needed.
 :---: | :---:
+
 :heavy_exclamation_mark: | Cant be used with the "Show Value" setting.
 :---: | :---:
+
 :heavy_exclamation_mark: | Cant be used with mixed containers. Containers must have only one ID inside them.
 :---: | :---:
-
-
-| :white_check_mark:  | Doesn't get restricted by NQ's 30-second refresh rule, and can be refreshed as many times as needed.  |
-| :heavy_exclamation_mark:  | Cant be used with the "Show Value" setting.  |
-| :heavy_exclamation_mark:  | Cant be used with mixed containers. Containers must have only one ID inside them.  |
 
 - :green_square: Checked = True (Will show)
 - :red_square: Unchecked = False (Will hide)
