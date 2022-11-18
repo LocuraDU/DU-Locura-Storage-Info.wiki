@@ -5,6 +5,7 @@
 
 - [ADDED] Option to reverse the RGB colors for the percent bar.
 - [ADDED] Option to show how many items left in container. 
+- [ADDED] Option to show hub placement frame.
 - [ADDED] **Up to 5 screens, and 5 container/hub support.**
 - [ADDED] Automatically turns on screens if screens are off.
 - [CHANGED] Header bar item name is now all caps.
