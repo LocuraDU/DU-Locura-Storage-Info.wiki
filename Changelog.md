@@ -8,7 +8,7 @@
 - [ADDED] Option to show hub placement frame.
 - [ADDED] **Up to 5 screens, and 5 container/hub support.**
 - [ADDED] Automatically turns on screens if screens are off.
-- [ADDED] Total storage to storage used text on bottom right of screen. Will now show USED/TOTAL L/KL
+- [ADDED] Total storage to storage used text on bottom right of screen.
 - [CHANGED] Header bar item name is now all caps.
 # v2.1 (11/07/2022)
 - [MAJOR] Code layout changes, all backend does nothing on front end. It's for me.
