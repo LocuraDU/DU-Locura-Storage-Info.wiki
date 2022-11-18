@@ -19,6 +19,8 @@
 - :red_square: Unchecked = False (Red/Orange/Yellow/Green)
 ## Show Frame
  Will show or hide the hub placement frame on screen.
+- :green_square: Checked = True (Will show)
+- :red_square: Unchecked = False (Will hide)
 # Options Added In v2.1
 ## Item ID
  Change the itemID based on the item you are keeping track of. A list of game ID's are found here (https://du-lua.dev/#/items). The itemID tells the script what icon, and name, to show on the screen. 
