@@ -1,3 +1,8 @@
+# Options Added In v2.3
+## Show Frame
+ Will show or hide the hub placement frame on screen.
+- :green_square: Checked = True (Will show)
+- :red_square: Unchecked = False (Will hide)
 # Options Added In v2.2
 ## Show Count
  This will show how many items are left in the container.
@@ -17,10 +22,6 @@
  Reverses the RGB on the percent bar.
 - :green_square: Checked = True (Green/Yellow/Orange/Red)
 - :red_square: Unchecked = False (Red/Orange/Yellow/Green)
-## Show Frame
- Will show or hide the hub placement frame on screen.
-- :green_square: Checked = True (Will show)
-- :red_square: Unchecked = False (Will hide)
 ## Show Total
  Will show or hide the total amount of storage next to what's being used on the bottom right of the screen.
 - :green_square: Checked = True (Will show)
