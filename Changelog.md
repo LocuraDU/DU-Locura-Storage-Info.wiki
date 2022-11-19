@@ -9,6 +9,8 @@
 - [ADDED] **Up to 5 screens, and 5 container/hub support.**
 - [ADDED] Automatically turns on screens if screens are off.
 - [ADDED] Total storage to storage used text on bottom right of screen.
+- [REMOVED] Filter with old ore names no longer being used.
+- [REMOVED] Filter with functions for getting information to another location.
 - [CHANGED] Header bar item name is now all caps.
 # v2.1 (11/07/2022)
 - [MAJOR] Code layout changes, all backend does nothing on front end. It's for me.
