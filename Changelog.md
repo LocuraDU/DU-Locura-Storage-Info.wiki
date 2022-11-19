@@ -1,10 +1,10 @@
 # v2.3 (BETA)
 :heavy_exclamation_mark: | Current nightly build is [beta23.json](https://github.com/LocuraDU/DU-Locura-Storage-Info/blob/main/beta/beta23.json).
 :---: | :---
+- [ADDED] Option to show hub placement frame.
 # v2.2 (11/18/2022)
 - [ADDED] Option to reverse the RGB colors for the percent bar.
 - [ADDED] Option to show how many items left in container. 
-- [ADDED] Option to show hub placement frame.
 - [ADDED] **Up to 5 screens, and 5 container/hub support.**
 - [ADDED] Automatically turns on screens if screens are off.
 - [ADDED] Total storage to storage used text on bottom right of screen.
