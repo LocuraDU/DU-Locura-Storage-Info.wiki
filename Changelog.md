@@ -2,7 +2,7 @@
 :heavy_exclamation_mark: | Current nightly build is [beta23.json](https://github.com/LocuraDU/DU-Locura-Storage-Info/blob/main/beta/beta23.json).
 :---: | :---
 - [ADDED] Option to show hub placement frame.
-- [ADDED] Option to show total amount of items that will fit.
+- [ADDED] Total amount of items that will fit under total count text.
 - [CHANGED] Output LUA text to one line for each pair.
 - [REMOVED] Duplicate line of code.
 # v2.2 (11/18/2022)
