@@ -2,6 +2,7 @@
 :heavy_exclamation_mark: | Current nightly build is [beta23.json](https://github.com/LocuraDU/DU-Locura-Storage-Info/blob/main/beta/beta23.json).
 :---: | :---
 - [ADDED] Option to show hub placement frame.
+- [ADDED] Option to show total amount of items that will fit.
 - [CHANGED] Output LUA text to one line for each pair.
 # v2.2 (11/18/2022)
 - [ADDED] Option to reverse the RGB colors for the percent bar.
