@@ -4,6 +4,7 @@
 - [ADDED] Option to show hub placement frame.
 - [ADDED] Option to show total amount of items that will fit.
 - [CHANGED] Output LUA text to one line for each pair.
+- [REMOVED] Duplicate line of code.
 # v2.2 (11/18/2022)
 - [ADDED] Option to reverse the RGB colors for the percent bar.
 - [ADDED] Option to show how many items left in container. 
