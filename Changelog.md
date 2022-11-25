@@ -1,7 +1,7 @@
 # v2.3 (BETA)
 :heavy_exclamation_mark: | Current nightly build is [beta23.json](https://github.com/LocuraDU/DU-Locura-Storage-Info/blob/main/beta/beta23.json).
 :---: | :---
-- [ADDED] Option to show hub placement frame.
+- [ADDED] Option to show hub placement frame. (ON HOLD)
 - [ADDED] Total amount of items that will fit under total count text.
 - [ADDED] Slot numbers to the console text output.
 - [CHANGED] Output console text to one line for each pair/channel.
