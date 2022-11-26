@@ -4,6 +4,7 @@
 - [ADDED] Total amount of items that will fit under total count text.
 - [ADDED] Slot numbers to the console text output.
 - [CHANGED] Output console text to one line for each pair/channel.
+- [CHANGED] Credit format.
 - [REMOVED] Duplicate line of code.
 # v2.2 (11/18/2022)
 - [ADDED] Option to reverse the RGB colors for the percent bar.
