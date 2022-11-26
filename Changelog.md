@@ -1,4 +1,4 @@
-# v2.3 (BETA)
+# v2.3 (11/26/2022)
 :heavy_exclamation_mark: | Current nightly build is [beta23.json](https://github.com/LocuraDU/DU-Locura-Storage-Info/blob/main/beta/beta23.json).
 :---: | :---
 - [ADDED] Total amount of items that will fit under total count text.
