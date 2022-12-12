@@ -1,5 +1,6 @@
 # v2.4 (BETA)
 - [CHANGED] Changed the item ID to item stack total mass in LUA printout.
+- [REMOVED] Some old code from v2.2 I had left in incase some users had issues.
 # v2.3 (11/26/2022)
 - [ADDED] Total amount of items that will fit under total count text.
 - [ADDED] Slot numbers to the console text output.
