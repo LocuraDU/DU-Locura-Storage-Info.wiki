@@ -4,6 +4,8 @@
 - Edit Lua Parameters ([See Usage Wiki Page](https://github.com/LocuraDU/DU-Locura-Storage-Info/wiki/Usage))
 - Turn on Screen & Activate Board. (v2.2+ will auto turn on any screens that are off.)
 
+A list of all in game item ID's : https://du-lua.dev/#/items
+
 ## v2.2+
  If you are updating to version 2.2+ from a past version, everything will work as intended. **HOWEVER** now you will be able to link up to 5 hubs/containers and 5 screens in "pairs" or "zones". This will allow you to show contents of 5 containers/hubs on 5 different screens with only one board. Each screen can be a different size, and each container can be a different size.
 
