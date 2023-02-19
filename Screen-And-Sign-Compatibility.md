@@ -27,10 +27,10 @@
 - :green_square: Transparent Screen M
 - :green_square: Transparent Screen L
 ## Signs
-- :yellow_square: Sign XS
+- :blue_square: Sign XS
 - :blue_square: Sign S
 - :yellow_square: Sign M
-- :red_square: Sign L
-- :red_square: Vertical Sign XS
-- :red_square: Vertiacal Sign M
-- :red_square: Vertical Sign L
+- :blue_square: Sign L
+- :blue_square: Vertical Sign XS
+- :blue_square: Vertiacal Sign M
+- :blue_square: Vertical Sign L
