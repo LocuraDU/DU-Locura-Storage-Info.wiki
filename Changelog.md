@@ -1,4 +1,4 @@
-# v2.4 (BETA)
+# v2.4 (02/19/2023)
 - [CHANGED] Changed the item ID to item stack total mass in LUA printout.
 - [REMOVED] Some old code from v2.2 I had left in incase some users had issues.
 # v2.3 (11/26/2022)
