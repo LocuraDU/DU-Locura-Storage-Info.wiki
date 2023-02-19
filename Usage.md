@@ -1,8 +1,3 @@
-# Options Added In v2.3
-## Show Frame
- Will show or hide the hub placement frame on screen.
-- :green_square: Checked = True (Will show)
-- :red_square: Unchecked = False (Will hide)
 # Options Added In v2.2
 ## Show Count
  This will show how many items are left in the container.
