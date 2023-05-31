@@ -1,6 +1,9 @@
 # v2.5 (BETA)
-- [ADDED] option to change the background color for each individual screen.
-- [ADDED] option to change the RGB direction for each individual screen.
+- [ADDED] Option to change the background color for each individual screen.
+- [ADDED] Option to change the RGB direction for each individual screen.
+- [ADDED] Lot more info when you hover over script options.
+- [REMOVED] Wallpaper URL option.
+- [REMOVED] Use wallpaper option.
 # v2.4 (02/19/2023)
 - [CHANGED] Changed the item ID to item stack total mass in LUA printout.
 - [REMOVED] Some old code from v2.2 I had left in incase some users had issues.
