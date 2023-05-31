@@ -2,6 +2,7 @@
 - [ADDED] Option to change the background color for each individual screen.
 - [ADDED] **Option to change the RGB direction for each individual screen.**
 - [ADDED] Lot more info when you hover over script options.
+- [FIXED] Some text spacing issues.
 - [REMOVED] Wallpaper URL option.
 - [REMOVED] Use wallpaper option.
 # v2.4 (02/19/2023)
