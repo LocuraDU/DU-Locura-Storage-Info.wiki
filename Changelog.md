@@ -6,9 +6,7 @@
 - [ADDED] Options for each screen to manually input container volume.
 - [ADDED] NexusMods URL on the console output.
 - [FIXED] Some text spacing issues.
-- [FIXED] Cleaned up more of the old code.
-- [REMOVED] Wallpaper URL option.
-- [REMOVED] Use wallpaper option.
+- [REMOVED] Cleaned up more of the old code.
 # v2.4 (02/19/2023)
 - [CHANGED] Changed the item ID to item stack total mass in LUA printout.
 - [REMOVED] Some old code from v2.2 I had left in incase some users had issues.
