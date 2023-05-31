@@ -4,7 +4,9 @@
 - [ADDED] Lot more info when you hover over script options.
 - [ADDED] Option to override the script auto grabbing container volume.
 - [ADDED] Options for each screen to manually input container volume.
+- [ADDED] NexusMods URL on the console output.
 - [FIXED] Some text spacing issues.
+- [FIXED] Cleaned up more of the old code.
 - [REMOVED] Wallpaper URL option.
 - [REMOVED] Use wallpaper option.
 # v2.4 (02/19/2023)
