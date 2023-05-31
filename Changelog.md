@@ -3,7 +3,7 @@
 - [ADDED] **Option to change the RGB direction for each individual screen.**
 - [ADDED] Lot more info when you hover over script options.
 - [ADDED] Option to override the script auto grabbing container volume.
-- [ADDED] Options for each screen to manually input container size.
+- [ADDED] Options for each screen to manually input container volume.
 - [FIXED] Some text spacing issues.
 - [REMOVED] Wallpaper URL option.
 - [REMOVED] Use wallpaper option.
