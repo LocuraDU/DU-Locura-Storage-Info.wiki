@@ -1,4 +1,4 @@
-# v2.5 (BETA)
+# v2.5 (6/01/2023)
 - [ADDED] Option to change the background color for each individual screen.
 - [ADDED] **Option to change the RGB direction for each individual screen.**
 - [ADDED] Lot more info when you hover over script options.
