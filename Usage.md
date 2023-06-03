@@ -1,3 +1,10 @@
+# Options Added In v2.5
+## AutoContainer 
+ Auto look up container/hub size
+- :green_square: Checked = True (Script will look up the container/hub max volume itself)
+- :red_square: Unchecked = False (You manually input the container/hub size)
+## ContSize
+ If not using the AutoContainer feature place the container/hub max volume here.
 # Options Added In v2.2
 ## Show Count
  This will show how many items are left in the container.
