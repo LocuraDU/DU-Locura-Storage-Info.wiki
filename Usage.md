@@ -1,6 +1,6 @@
 # Options Added In v2.6
 ## Show B Total
- Will show or hide the total at the bottom left of screen
+ Will show or hide the total at the bottom right of screen
 - :green_square: Checked = True (Will show total)
 - :red_square: Unchecked = False (Will hide total)
 # Options Added In v2.5
