@@ -1,3 +1,5 @@
+# v2.6 (7/15/2023)
+- [ADDED] Option to hide total value on bottom right of screen under storage bar.
 # v2.5 (6/1/2023)
 - [ADDED] Option to change the background color for each individual screen.
 - [ADDED] **Option to change the RGB direction for each individual screen.**
