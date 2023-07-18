@@ -1,5 +1,5 @@
 # v3.0 (PENDING)
-- [ADDED] **Option to use one hub with multiple screens**.
+- [ADDED] **Option to use multiple screens with one hub**.
 # v2.6 (7/15/2023)
 - [ADDED] Option to hide total value on bottom right of screen under storage bar.
 # v2.5 (6/1/2023)
