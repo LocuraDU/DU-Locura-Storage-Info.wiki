@@ -19,7 +19,7 @@
 - Enable the "UseXScreens1Container" option on top of the LUA options menu.
 - Edit the rest of the Lua Parameters ([See Usage Wiki Page](https://github.com/LocuraDU/DU-Locura-Storage-Info/wiki/Usage))
 - Turn on Screen & Activate Board. (v2.2+ will auto turn on any screens that are off.)
-- Using this mode forces the script to use NQ's API 30 second update limit. 
+- **Using this mode forces the script to use NQ's API 30 second update limit.** 
 
 # Other Notes
 :heavy_exclamation_mark: | A list of all in game item ID's : https://du-lua.dev/#/items 
