@@ -1,3 +1,8 @@
+# Options Added In v3.0
+## UseXScreens1Container
+ When you want to use the script for one hub/container but show multiple products in the hub/container on multiple screens. When enabled sctip LUA options work as normal by you placing the item IDs in the option fields for that screen.
+- :green_square: Checked = True (Enable multi screen mode)
+- :red_square: Unchecked = False (Disable multi screen mode)
 # Options Added In v2.6
 ## Show B Total
  Will show or hide the total at the bottom right of screen
