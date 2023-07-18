@@ -21,6 +21,7 @@
 - Turn on Screen & Activate Board. (v2.2+ will auto turn on any screens that are off.)
 - Using this mode forces the script to use NQ's API 30 second update limit. 
 
+# Other Notes
 :heavy_exclamation_mark: | A list of all in game item ID's : https://du-lua.dev/#/items 
 :---: | :---
 
