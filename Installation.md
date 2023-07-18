@@ -1,4 +1,4 @@
-:heavy_exclamation_mark: | The script has 3 different modes. 
+:heavy_exclamation_mark: | The script has 3 different modes. Please choose the mode you will need to use and follow that modes install.
 :---: | :---
 
 # Single HUB/Container - Single Screen/Sign
