@@ -1,5 +1,7 @@
 # v3.0 (PENDING)
 - [ADDED] **Option to use multiple screens with one hub**.
+- [REMOVED] Removed some code from older options that were removed.
+- [REMOVED] NexusMods mention in code credits.
 # v2.6 (7/15/2023)
 - [ADDED] Option to hide total value on bottom right of screen under storage bar.
 # v2.5 (6/1/2023)
