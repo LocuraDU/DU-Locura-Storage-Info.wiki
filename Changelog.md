@@ -1,4 +1,4 @@
-# v3.0 (PENDING)
+# v3.0 (7/18/2023)
 - [MAJOR] **Option to use multiple screens with one hub**.
 - [CHANGED] My Discord username in code credits to new username.
 - [REMOVED] Removed some code from older options that were removed.
