@@ -1,12 +1,13 @@
 # v3.0 (PENDING)
-- [ADDED] **Option to use multiple screens with one hub**.
+- [MAJOR] **Option to use multiple screens with one hub**.
+- [CHANGED] My Discord username in code credits to new username.
 - [REMOVED] Removed some code from older options that were removed.
 - [REMOVED] NexusMods mention in code credits.
 # v2.6 (7/15/2023)
 - [ADDED] Option to hide total value on bottom right of screen under storage bar.
 # v2.5 (6/1/2023)
 - [ADDED] Option to change the background color for each individual screen.
-- [ADDED] **Option to change the RGB direction for each individual screen.**
+- [MAJOR] **Option to change the RGB direction for each individual screen.**
 - [ADDED] Lot more info when you hover over script options.
 - [ADDED] Option to override the script auto grabbing container volume.
 - [ADDED] Options for each screen to manually input container volume.
@@ -25,7 +26,7 @@
 # v2.2 (11/18/2022)
 - [ADDED] Option to reverse the RGB colors for the percent bar.
 - [ADDED] Option to show how many items left in container. 
-- [ADDED] **Up to 5 screens, and 5 container/hub support.**
+- [MAJOR] **Up to 5 screens, and 5 container/hub support.**
 - [ADDED] Automatically turns on screens if screens are off.
 - [ADDED] Total storage to storage used text on bottom right of screen.
 - [REMOVED] Filter with old ore names no longer being used.
