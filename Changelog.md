@@ -3,6 +3,7 @@
 - [CHANGED] My Discord username in code credits to new username.
 - [REMOVED] Removed some code from older options that were removed.
 - [REMOVED] NexusMods mention in code credits.
+- [UPDATED] The scripts install wiki page.
 # v2.6 (7/15/2023)
 - [ADDED] Option to hide total value on bottom right of screen under storage bar.
 # v2.5 (6/1/2023)
