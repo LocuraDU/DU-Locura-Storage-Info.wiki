@@ -13,7 +13,7 @@
 - Edit Lua Parameters ([See Usage Wiki Page](https://github.com/LocuraDU/DU-Locura-Storage-Info/wiki/Usage))
 - Turn on Screen & Activate Board. (v2.2+ will auto turn on any screens that are off.)
 
-# Single HUB/Container - Single Screen/Sign
+# Single HUB/Container - Multi Screen/Sign
 - Link Programming Board to Hub/Container then link up to 5 screens.
 - Copy contents of "config.json" and right click on programming board > Advanced > Paste Lua configuration from clipboard.
 - Enable the "UseXScreens1Container" option on top of the LUA options menu.
